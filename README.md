@@ -1,2 +1,2 @@
-# DeepLearning-SE4050-Project-Tomato
-DeepLearning-SE4050-Project-Tomato
+# DeepLearning-SE4050-Project-Potato
+DeepLearning-SE4050-Project-Potato
